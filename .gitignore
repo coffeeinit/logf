@@ -1,0 +1,46 @@
+# ── Build artifacts ──────────────────────────────────
+/target/
+**/*.rs.bk
+*.pdb
+
+# ── Profiling / coverage ─────────────────────────────
+*.profraw
+*.profdata
+perf.data*
+coverage/
+lcov.info
+/tarpaulin-report.html
+
+# ── Editor / IDE ─────────────────────────────────────
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+*.swp
+*.swo
+*~
+
+# ── OS junk ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Secrets / local config ───────────────────────────
+.env
+.env.*
+!.env.example
+.cargo/config.toml
+.cargo/credentials.toml
+
+# ── Backups ──────────────────────────────────────────
+*.bak
+*.orig
+*.rej
+Cargo.lock.bak
+
+# ── Local scratch ────────────────────────────────────
+/scratch/
+/playground/
+/notes.md

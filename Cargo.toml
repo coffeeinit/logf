@@ -1,0 +1,23 @@
+[package]
+name = "logf"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Fast, minimal, zero-alloc logfmt logger for Rust (port of zerodha/logf)"
+repository = "https://github.com/coffeeinit/logf"
+readme = "README.md" 
+categories = ["development-tools::debugging"]
+keywords = ["logging", "logfmt", "structured"]
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "log_bench"
+harness = false
+
+[lib]
+bench = false
